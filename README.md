@@ -105,11 +105,6 @@ El proceso de desarrollo fue este:
 8. ajustar la interfaz para que fuera clara y agradable de usar
 9. compilar el proyecto para confirmar que todo quedaba correcto
 
-## Consideraciones
-
-- el tiempo real aquí se resolvió con polling, no con sockets
-- el tablero no guarda historial persistente si el backend se reinicia
-- `p5` genera un bundle relativamente grande, pero para el laboratorio funciona bien
 
 ## Relación con el backend
 
